@@ -1,6 +1,6 @@
 cask "zerminal" do
-  version "0.4.3"
-  sha256 "6481640d5e4523198d6c6b19f8a3a308deccf0e2bc7fa8f362b8bf1f8d241991"
+  version "0.4.4"
+  sha256 "1834276f1e1cea41e9c1fe6e0231d6f1b6ab5d1f6960997b5029871664cad743"
 
   url "https://github.com/elleryfamilia/zerminal/releases/download/v#{version}/Zerminal-aarch64.dmg"
   name "Zerminal"
